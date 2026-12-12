@@ -1,8 +1,8 @@
-# 🏗️ Active Directory Enterprise Home Lab
+# Active Directory Enterprise Lab
 
 > Hands-on Windows Server 2022 enterprise lab demonstrating Active Directory, DNS, DHCP, NAT, and PowerShell automation.
 
-## Overview
+## Project summary
 
 This project demonstrates the deployment of a **Windows Server 2022 Active Directory domain environment** with integrated **DNS, DHCP, and NAT routing**, along with **PowerShell-based bulk user provisioning** and a **Windows 10 domain-joined client**.
 
@@ -10,7 +10,7 @@ The goal of this lab was to simulate a real small-enterprise on-prem identity an
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ![Architecture Diagram](diagram/diagram.png)
 
@@ -18,7 +18,7 @@ This architecture simulates a small enterprise environment where a Windows Serve
 
 ---
 
-## 🧰 Technologies Used
+## Technologies Used
 
 - Windows Server 2022 Standard  
 - Windows 10 Enterprise  
@@ -31,7 +31,7 @@ This architecture simulates a small enterprise environment where a Windows Serve
 
 ---
 
-## 📐 Network Design
+## Network Design
 
 **Domain:** `mydomain.com`  
 **Domain Controller IP:** `172.16.0.1`  
@@ -48,7 +48,7 @@ DNS was automatically installed and configured during Active Directory domain pr
 
 ---
 
-## ⚙️ Deployment Steps
+## Deployment Steps
 
 ### 1. Configure Static IP for Domain Controller
 Assigned a static IP to the internal network interface to ensure stable Active Directory and DNS operations.  
@@ -154,7 +154,7 @@ Verified the domain-joined computer object appeared in Active Directory.
 
 ---
 
-## ✅ Final Outcome
+## Final Outcome
 
 - Fully operational Windows Server 2022 domain  
 - Active Directory Domain Services deployed  
@@ -163,11 +163,11 @@ Verified the domain-joined computer object appeared in Active Directory.
 - 1000 domain users provisioned via PowerShell  
 - Windows 10 client successfully joined to domain  
 
-This environment mirrors a real-world small enterprise Windows infrastructure.
+This educational lab demonstrates core domain services. Combining domain controller and routing roles simplifies the lab; a production design would typically separate roles and apply additional security controls.
 
 ---
 
-## 🎯 Skills Demonstrated
+## Skills Demonstrated
 
 - Windows Server 2022 Administration  
 - Active Directory Domain Deployment  
@@ -180,7 +180,7 @@ This environment mirrors a real-world small enterprise Windows infrastructure.
 
 ---
 
-## 📜 Script Attribution
+## Script Attribution
 
 Bulk Active Directory user creation script sourced from Josh Madakor’s GitHub repository:  
 https://github.com/joshmadakor1/AD_PS/blob/master/1_CREATE_USERS.ps1
@@ -189,7 +189,7 @@ Used and adapted for educational lab deployment.
 
 ---
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 - Group Policy deployment  
 - File server with NTFS permissions  
